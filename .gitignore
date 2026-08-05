@@ -1,0 +1,12 @@
+env/
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.vscode/
+.idea/
+.pytest_cache/
+codigo_generado.py
+test_codigo_generado.py
